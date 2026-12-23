@@ -1,0 +1,26 @@
+[package]
+name = "lumen-editor"
+version = "0.1.0"
+description = "A lightweight AI-native desktop code editor"
+authors = ["Lumen Editor contributors"]
+edition = "2024"
+
+[lib]
+name = "lumen_editor_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+notify = "8"
+portable-pty = "0.9"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tempfile = "3"
+thiserror = "2"
+uuid = { version = "1", features = ["v4"] }
+which = "8"
+url = "2"
